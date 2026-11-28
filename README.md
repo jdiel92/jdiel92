@@ -2,9 +2,9 @@
 
 <div align="center">
   <h1>Julian Diel</h1>
-  <p><strong>Desenvolvedor Web Full Stack</strong> · JavaScript · React · Node.js</p>
+  <h3><p><strong>Desenvolvedor Web Full Stack</strong> · JavaScript · React · Node.js</p>
   <p><em>Transformando problemas reais em soluções tecnológicas.</em></p>
-  <p>
+  <p></p></h3>
     <img src="https://img.shields.io/badge/Desenvolvimento_Web-0B1F3A?style=flat-square&labelColor=0B1F3A&color=C9A227" alt="Desenvolvimento Web" />
   </p>
 </div>
