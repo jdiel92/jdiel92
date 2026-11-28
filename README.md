@@ -1,113 +1,81 @@
+[Português](README.md) | [English](README.en.md)
 
- ### Olá, eu sou Julian Diel 👋 ###
+<div align="center">
+  <h1>Julian Diel</h1>
+  <p><strong>Desenvolvedor Web Full Stack</strong> · JavaScript · React · Node.js</p>
+  <p><em>Transformando problemas reais em soluções tecnológicas.</em></p>
+  <p>
+    <img src="https://img.shields.io/badge/Desenvolvimento_Web-0B1F3A?style=flat-square&labelColor=0B1F3A&color=C9A227" alt="Desenvolvimento Web" />
+  </p>
+</div>
 
-### Desenvolvedor Web Júnior | JavaScript | React | Node.js
+---
 
+## Sobre mim
 
-# 🇧🇷 Português
+Estou em busca da minha primeira oportunidade profissional em desenvolvimento de software, com interesse em posições de Frontend e Full Stack Júnior.
 
-Sou Desenvolvedor Web Full Stack com foco na construção de soluções tecnológicas para problemas reais.
+Minha trajetória combina programação, negócios, contabilidade e licitações públicas. Desenvolvo projetos próprios a partir de necessidades reais, usando tecnologia para resolver problemas, automatizar processos e melhorar operações empresariais.
 
-Tenho experiência prática com JavaScript, React, Node.js, Express, APIs REST, SQL, Git e GitHub.
-
-Atualmente desenvolvo projetos próprios, aplicando conhecimentos de programação, arquitetura de software, desenvolvimento de interfaces e integração entre frontend e backend.
-
-## 🚀 Projeto em destaque
+## Projetos em destaque
 
 ### PROCURATO
-Sistema de monitoramento e gestão de licitações públicas, desenvolvido para facilitar a identificação de oportunidades, acompanhamento de processos e gerenciamento de contratos e pedidos.
 
-Objetivo: centralizar ferramentas e informações para tornar a participação em licitações mais organizada e eficiente.
+Projeto próprio em desenvolvimento para monitoramento e gestão de licitações públicas. A proposta é centralizar informações, apoiar a identificação de oportunidades e facilitar a organização dos processos licitatórios, conectando tecnologia, negócios e compras públicas.
 
-**Tecnologias:** JavaScript • React • Node.js • SQL • Git • GitHub
+**Tecnologias:** React.js, JavaScript, Node.js e APIs REST.
 
-Status: Em desenvolvimento.
-### LeadFlow
+### TaskFlow
 
-Sistema Full Stack para gerenciamento e distribuição de leads entre vendedores.
+Aplicação web responsiva para gerenciamento de tarefas e produtividade, desenvolvida em uma simulação de ambiente profissional com requisitos, revisão, refatoração, testes e publicação.
 
-Criado a partir de uma necessidade real de uma operação comercial, com foco na organização e automação da distribuição de oportunidades de vendas.
-**Tecnologias:**
+- CRUD de tarefas, prioridades e status.
+- Pesquisa, filtros combináveis, ordenação e indicadores.
+- Persistência com LocalStorage, componentes reutilizáveis, Custom Hooks e testes automatizados.
 
-JavaScript • React • Node.js • Express • SQLite • API REST
+**Tecnologias:** React.js, JavaScript, CSS3 e Vite.
 
-## 🛠️ Tecnologias
-
-**Frontend:** HTML5, CSS3, JavaScript, React
-
-**Backend:** Node.js, Express
-
-**Banco de dados:** SQL, SQLite
-
-**Ferramentas:** Git, GitHub, VS Code
-
-**Conceitos:** APIs REST, integração Frontend/Backend, lógica de programação
-
-## 🎯 Atualmente
-
-Desenvolvendo o PROCURATO, uma plataforma de gestão de licitações.
-
-Evoluindo projetos Full Stack baseados em necessidades reais.
-
-Aprofundando conhecimentos em JavaScript, React e Node.js.
-
-Estudando arquitetura de software e desenvolvimento de aplicações.
-
-⭐ Sempre aprendendo, desenvolvendo e evoluindo.
-
-# 🇺🇸 English
-
-I am a Full Stack Web Developer focused on building technology solutions to solve real-world problems.
-
-I have practical experience with JavaScript, React, Node.js, Express, REST APIs, SQL, Git, and GitHub.
-
-I am currently developing personal projects, applying my knowledge of programming, software architecture, interface development, and frontend/backend integration.
-
-## 🚀 Featured Projects
-
-### PROCURATO.
-A public procurement monitoring and management system designed to simplify opportunity discovery, process tracking, and contract and order management.
-
-Goal: To centralize tools and information, making participation in public procurement processes more organized and efficient.
-**Technologies:** JavaScript • React • Node.js • SQL • Git • GitHub
-
-Status:In development.
+[Repositório](https://github.com/jdiel92/TaskFlow) · [Aplicação publicada](https://task-flow-xi-ecru.vercel.app)
 
 ### LeadFlow
 
-A Full Stack system for managing and distributing leads among sales representatives.
+Projeto Full Stack em desenvolvimento para organizar processos comerciais e gerenciar a distribuição de oportunidades entre vendedores, criado a partir de uma necessidade real de operação.
 
-Created to address a real business need, focusing on organizing and automating the distribution of sales opportunities.
-**Technologies:**
+**Tecnologias:** React.js, JavaScript, Node.js, Express.js, APIs REST e SQLite.
 
-JavaScript • React • Node.js • Express • SQLite • API REST
+[Repositório no GitHub](https://github.com/jdiel92/LeadFlow)
 
-## 🛠️ Technologies
+### LeadFlow Central
 
-**Frontend:** HTML5, CSS3, JavaScript, React
+Projeto em evolução cujo objetivo é centralizar e organizar a distribuição de atendimentos comerciais via WhatsApp.
 
-**Backend:** Node.js, Express
+## Tecnologias e práticas
 
-**Databases:** SQL, SQLite
+- **Frontend:** JavaScript, React.js, HTML5 e CSS3
+- **Backend:** Node.js, Express.js e APIs REST
+- **Banco de dados:** SQL e SQLite
+- **Ferramentas:** Git, GitHub, VS Code, Vite e Vercel
+- **Qualidade de software:** testes automatizados, refatoração, componentização, responsividade e Custom Hooks
 
-**Tools:** Git, GitHub, VS Code
+### Desenvolvimento assistido por IA
 
-**Concepts:** REST APIs, Frontend/Backend integration, programming logic
+Utilizo o OpenAI Codex como ferramenta complementar de produtividade e desenvolvimento, sem substituir o estudo, a compreensão técnica ou a tomada de decisões.
 
-## 🎯 Currently
+## Formação
 
-Developing PROCURATO, a public procurement management platform.
+**Labenu — Desenvolvimento Web Full Stack**
 
-Improving Full Stack projects based on real-world needs.
+Formação concluída · agosto de 2022 a agosto de 2024 · 1.040 horas
 
-Deepening my knowledge of JavaScript, React, and Node.js.
+## Idiomas
 
-Studying software architecture and application development.
+- Português: nativo.
+- Inglês: básico, em desenvolvimento.
 
-⭐ Always learning, building, and improving.
+## Contato
 
-## 📫 Contato | Contact
- <a href="https://instagram.com/juliandiel_" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="https://www.linkedin.com/in/juliandiel92/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a></div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F3A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliandiel92)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=flat-square&logo=github&logoColor=white)](https://github.com/jdiel92)
+[![E-mail](https://img.shields.io/badge/E--mail-0B1F3A?style=flat-square&logo=icloud&logoColor=white)](mailto:drdiel92@icloud.com)
 
 
